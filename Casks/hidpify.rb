@@ -1,6 +1,6 @@
 cask "hidpify" do
-  version "0.1.9"
-  sha256 "ce4ba1d670736ebf0c2bbaf945f385b777e1074c0ee1312e208fc274349fdd46"
+  version "0.1.10"
+  sha256 "f479a8766ff95227d51008874b604f9b4eaf389955e20f57e6c2e3f68e6e3623"
 
   url "https://github.com/raeseoklee/hidpify/releases/download/v#{version}/Hidpify.app.zip"
   name "Hidpify"

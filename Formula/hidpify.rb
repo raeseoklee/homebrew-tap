@@ -6,9 +6,9 @@ class Hidpify < Formula
   # and an outdated/missing one fails the install outright. The binary is ad-hoc
   # signed at release time and its signature survives Homebrew's copy, so no
   # toolchain (not even codesign) is required here.
-  url "https://github.com/raeseoklee/hidpify/releases/download/v0.1.9/hidpify-0.1.9-macos-universal.tar.gz"
-  sha256 "b3585e7e738f03dcc3a35b80661438505115be54c4b0567791ecf9ab63c65ce3"
-  version "0.1.9"
+  url "https://github.com/raeseoklee/hidpify/releases/download/v0.1.10/hidpify-0.1.10-macos-universal.tar.gz"
+  sha256 "a6a9ef3a48aaeb40b59151eac4f252e286faf050ee4084c57cc19195275e880d"
+  version "0.1.10"
   license "Apache-2.0"
 
   depends_on macos: :sonoma
