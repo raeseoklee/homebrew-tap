@@ -24,11 +24,13 @@ cask "hidpify" do
   # code marks the cask "untrusted", so a plain `brew upgrade` skips it — update
   # the app with `brew upgrade --cask …`. That friction is acceptable; a deleted
   # app is not.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/Hidpify.app"],
-                   sudo:         false,
-                   must_succeed: false
+  #
+  # Written as `postflight_steps` (Homebrew 7 deprecated the Ruby `postflight`
+  # block). Same command, same must_succeed: false — only the syntax changed.
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Hidpify.app"],
+        must_succeed: false
   end
 
   uninstall quit: "dev.irae.hidpify.app"
